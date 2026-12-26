@@ -1,0 +1,12 @@
+id = "multi-companion"
+name = "Multi-Companion"
+version = "0.1.0"
+api = "0.3.1"
+runtime = "script-host"
+scripts = ["main.luau"]
+authors = ["Joshypoo"]
+license = "MIT"
+description = "Allows recruiting more than one humanoid and critter companion."
+permissions = ["events", "game.read", "game.write", "config"]
+script-permissions = ["events", "game.read", "game.write", "config"]
+function-prefix = "MultiCompanion_"
